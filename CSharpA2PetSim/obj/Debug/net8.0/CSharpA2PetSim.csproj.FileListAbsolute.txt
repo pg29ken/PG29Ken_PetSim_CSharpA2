@@ -1,0 +1,14 @@
+C:\Users\kenar\source\repos\CSharpA2PetSim\CSharpA2PetSim\bin\Debug\net8.0\CSharpA2PetSim.exe
+C:\Users\kenar\source\repos\CSharpA2PetSim\CSharpA2PetSim\bin\Debug\net8.0\CSharpA2PetSim.deps.json
+C:\Users\kenar\source\repos\CSharpA2PetSim\CSharpA2PetSim\bin\Debug\net8.0\CSharpA2PetSim.runtimeconfig.json
+C:\Users\kenar\source\repos\CSharpA2PetSim\CSharpA2PetSim\bin\Debug\net8.0\CSharpA2PetSim.dll
+C:\Users\kenar\source\repos\CSharpA2PetSim\CSharpA2PetSim\bin\Debug\net8.0\CSharpA2PetSim.pdb
+C:\Users\kenar\source\repos\CSharpA2PetSim\CSharpA2PetSim\obj\Debug\net8.0\CSharpA2PetSim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kenar\source\repos\CSharpA2PetSim\CSharpA2PetSim\obj\Debug\net8.0\CSharpA2PetSim.AssemblyInfoInputs.cache
+C:\Users\kenar\source\repos\CSharpA2PetSim\CSharpA2PetSim\obj\Debug\net8.0\CSharpA2PetSim.AssemblyInfo.cs
+C:\Users\kenar\source\repos\CSharpA2PetSim\CSharpA2PetSim\obj\Debug\net8.0\CSharpA2PetSim.csproj.CoreCompileInputs.cache
+C:\Users\kenar\source\repos\CSharpA2PetSim\CSharpA2PetSim\obj\Debug\net8.0\CSharpA2PetSim.dll
+C:\Users\kenar\source\repos\CSharpA2PetSim\CSharpA2PetSim\obj\Debug\net8.0\refint\CSharpA2PetSim.dll
+C:\Users\kenar\source\repos\CSharpA2PetSim\CSharpA2PetSim\obj\Debug\net8.0\CSharpA2PetSim.pdb
+C:\Users\kenar\source\repos\CSharpA2PetSim\CSharpA2PetSim\obj\Debug\net8.0\CSharpA2PetSim.genruntimeconfig.cache
+C:\Users\kenar\source\repos\CSharpA2PetSim\CSharpA2PetSim\obj\Debug\net8.0\ref\CSharpA2PetSim.dll
